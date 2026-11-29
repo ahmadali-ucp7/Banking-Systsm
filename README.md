@@ -35,7 +35,7 @@ A RESTful banking backend built using **Node.js, Express.js, and MongoDB**. This
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/ahmadali97143/Banking-Systsm.git
+git clone https://github.com/ahmadali-ucp7/Banking-Systsm.git
 cd Banking-Systsm
 ```
 
